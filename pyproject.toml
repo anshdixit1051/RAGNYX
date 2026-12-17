@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "live: marks tests that call real external services (Gemini API, DuckDuckGo, HuggingFace embeddings)",
+]
